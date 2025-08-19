@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">TesteLoginKotlin</string>
+    <string name="edt_usuario">Usuário</string>
+    <string name="edt_senha">Senha</string>
+    <string name="btn_Entar">Entrar</string>
+    <string name="txt_ou">ou</string>
+    <string name="btnGoogle">Entrar com o Google</string>
+
+
+</resources>
